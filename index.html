@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;400&display=swap">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header class="hero-section d-flex flex-column align-items-center justify-content-center text-white">
+        <div class="profile-img mb-3">
+            <img src="/assets/img/Yo2.jpeg" alt="Verónica Álvarez Díaz" class="rounded-circle shadow-lg" width="150" height="150">
+        </div>
+        <h1 class="display-4 fw-bold">Verónica Alvarez Díaz</h1>
+        <p class="lead mb-4">Trainner en Desarrollo Web y Tecnologías de la Información</p>
+        <nav class="mb-2">
+            <a href="#proyectos" class="btn btn-outline-light mx-1">Proyectos</a>
+            <a href="#formacion" class="btn btn-outline-light mx-1">Formación</a>
+            <a href="#contacto" class="btn btn-outline-light mx-1">Contacto</a>
+        </nav>
+        <div>
+            <a href="mailto:veronica@email.com" class="text-white-50 mx-2"><i class="bi bi-envelope"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" class="text-white-50 mx-2"><i class="bi bi-linkedin"></i></a>
+        </div>
+    </header>
+    <main class="container my-5 animate__animated animate__fadeIn">
+        <section id="proyectos">
+            <h2 class="mb-4 text-center fw-bold">Proyectos como Trainner</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow project-card">
+                        <div class="card-body">
+                            <h5 class="card-title">Taller de Introducción a HTML y CSS</h5>
+                            <p class="card-text">Diseño y ejecución de un taller práctico para principiantes, donde los estudiantes crearon su primera página web responsiva.</p>
+                            <button class="btn btn-outline-primary ver-mas">Ver más</button>
+                            <div class="info-extra mt-2" style="display:none;">
+                                <ul>
+                                    <li>Material didáctico propio</li>
+                                    <li>Ejercicios guiados y feedback personalizado</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow project-card">
+                        <div class="card-body">
+                            <h5 class="card-title">Simulación de Entrevistas Técnicas</h5>
+                            <p class="card-text">Organización de sesiones de simulación de entrevistas para estudiantes de desarrollo web, enfocadas en preguntas técnicas y soft skills.</p>
+                            <button class="btn btn-outline-primary ver-mas">Ver más</button>
+                            <div class="info-extra mt-2" style="display:none;">
+                                <ul>
+                                    <li>Feedback individual</li>
+                                    <li>Preparación para el mundo laboral</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow project-card">
+                        <div class="card-body">
+                            <h5 class="card-title">Mini Proyecto: Calculadora Web</h5>
+                            <p class="card-text">Guía paso a paso para que los estudiantes desarrollen una calculadora funcional usando JavaScript, reforzando lógica y buenas prácticas.</p>
+                            <button class="btn btn-outline-primary ver-mas">Ver más</button>
+                            <div class="info-extra mt-2" style="display:none;">
+                                <ul>
+                                    <li>Explicación de eventos y DOM</li>
+                                    <li>Desafío de personalización</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="formacion" class="mt-5">
+            <h2>Formación y Certificaciones</h2>
+            <ul>
+                <li>Ingeniería en Informática - Universidad (completar según tu CV)</li>
+                <li>Certificación en Desarrollo Web Full Stack</li>
+                <li>Capacitaciones en metodologías ágiles y educación digital</li>
+            </ul>
+        </section>
+        <section id="contacto" class="mt-5">
+            <h2>Contacto</h2>
+            <form id="form-contacto">
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre</label>
+                    <input type="text" class="form-control" id="nombre" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" required>
+                </div>
+                <div class="mb-3">
+                    <label for="mensaje" class="form-label">Mensaje</label>
+                    <textarea class="form-control" id="mensaje" rows="3" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar</button>
+            </form>
+            <div id="alerta-contacto" class="alert alert-success mt-3" style="display:none;">
+                ¡Mensaje enviado correctamente!
+            </div>
+        </section>
+    </main>
+    <footer class="footer-ux bg-gradient text-white text-center p-4 mt-5">
+        <div class="container">
+            <p class="mb-1">&copy; 2025 Verónica Álvarez Díaz</p>
+            <small class="text-white-50">Desarrollado con pasión por la educación y la tecnología.</small>
+        </div>
+    </footer>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/main.js"></script>
+</body>
+</html>
